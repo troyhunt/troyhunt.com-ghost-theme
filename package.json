@@ -14,7 +14,7 @@
         "posts_per_page": 10
     },
     "devDependencies": {
-        "gulp": "^4.0.2",
+        "gulp": "^5.0.0",
         "gulp-merge-media-queries": "^0.2.1",
         "gulp-concat": "^2.6.1",
         "gulp-cssmin": "^0.2.0",
