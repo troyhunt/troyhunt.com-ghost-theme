@@ -1,7 +1,7 @@
 {
     "name": "troy-hunt-custom",
     "description": "The custom theme powering troyhunt.com",
-    "version": "2.3.18",
+    "version": "2.3.19",
     "engines": {
         "ghost": ">=1.0.0"
     },
@@ -17,11 +17,11 @@
         "gulp": "^4.0.2",
         "gulp-merge-media-queries": "^0.2.1",
         "gulp-concat": "^2.6.1",
-        "gulp-cssmin": "^0.2.0",
+        "gulp-clean-css": "^4.3.0",
         "gulp-rename": "^2.0.0",
         "gulp-uglify": "^3.0.2"
     },
-    "keywords":[
+    "keywords": [
         "ghost-theme"
     ]
 }
