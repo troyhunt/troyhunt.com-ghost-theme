@@ -1224,6 +1224,19 @@ th, td
 
 @media (min-width:0)and (max-width:50em)
 {
+  body.show-menu
+  {
+    overflow: hidden;
+  }
+
+  .show-menu .header_block
+  {
+    /* A backdrop filter makes the header the containing block for fixed descendants. */
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    z-index: 100;
+  }
+
   .header_navMenu
   {
     padding: 2em 0 2em;
@@ -1241,7 +1254,9 @@ th, td
     left: -100px;
     width: 0;
     height: 100%;
-    background-color: rgba(44,42,36,.98);
+    overflow-y: auto;
+    background-color: #2c2a24;
+    visibility: hidden;
     opacity: 0;
     z-index: 9;
   }
@@ -1414,8 +1429,12 @@ th, td
   {
     width: 100%;
     display: flex;
-    align-items: center;
-    justify-content: center;
+    visibility: visible;
+  }
+
+  .header_navMenu_wrap nav
+  {
+    margin: auto;
   }
 
   .article-open.no-cover, .article_feature_first-img.no-cover, .profile.no-cover
